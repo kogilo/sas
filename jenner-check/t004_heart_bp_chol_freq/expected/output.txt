@@ -1,0 +1,40 @@
+                                                   The Jenner System               07:05 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Borderline            9       18.00             9        18.00
+                            Desirable            24       48.00            33        66.00
+                            High                 17       34.00            50       100.00
+                                                   The Jenner System               07:05 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                           Table of BP_Status by Chol_Status
+
+                                      BP_Status(Blood pressure status)
+                                                Chol_Status(Cholesterol status)
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Borderli|Desirabl|High    |  Total
+                                               |ne      |e       |        |
+                                      ---------+--------+--------+--------+
+                                      High     |      4 |      0 |     16 |     20
+                                               |   8.00 |   0.00 |  32.00 |  40.00
+                                               |  20.00 |   0.00 |  80.00 |
+                                               |  44.44 |   0.00 |  94.12 |
+                                      ---------+--------+--------+--------+
+                                      Normal   |      5 |     24 |      1 |     30
+                                               |  10.00 |  48.00 |   2.00 |  60.00
+                                               |  16.67 |  80.00 |   3.33 |
+                                               |  55.56 | 100.00 |   5.88 |
+                                      ---------+--------+--------+--------+
+                                      Total           9       24       17       50
+                                                  18.00    48.00    34.00   100.00
+
