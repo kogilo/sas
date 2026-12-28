@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T00:00:00Z",
+  "_captured_run_id": "r_5d8ae3727ca34fe08781ff12bc4d722a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: There were 50 observations read from the data set SASHELP.HEART.",
+    "NOTE: The data set WORK.HEART_STATS has 3 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

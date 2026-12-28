@@ -1,0 +1,1 @@
+{"bundle":"t001_cars_macrovar_filter","source_file":"week_3_exploring_and_validating_data/week_3_exploring_validating_data.sas","source_blob_sha":"e337841d5e6b77f9bae487f1164ca1496c443aa9","source_commit":"f733f77445efe266f45c5d6ae749c658dc040170","notes":"Macro-variable WHERE filter demo on sashelp.cars; statements unchanged, extracted from the larger script."}

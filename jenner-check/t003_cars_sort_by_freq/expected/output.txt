@@ -1,0 +1,46 @@
+                                                   The Jenner System               07:05 Monday, December 28, 2026     1
+
+------------------------------------------------ Region of origin=Asia -------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                     Vehicle type
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              SUV              2       11.11             2        11.11
+                              Sedan           12       66.67            14        77.78
+                              Sports           3       16.67            17        94.44
+                              Wagon            1        5.56            18       100.00
+                                                   The Jenner System               07:05 Monday, December 28, 2026     2
+
+----------------------------------------------- Region of origin=Europe ------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                     Vehicle type
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              SUV              4       11.76             4        11.76
+                              Sedan           24       70.59            28        82.35
+                              Sports           4       11.76            32        94.12
+                              Wagon            2        5.88            34       100.00
+                                                   The Jenner System               07:05 Monday, December 28, 2026     3
+
+------------------------------------------------- Region of origin=USA -------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                     Vehicle type
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              SUV              6       12.50             6        12.50
+                              Sedan           30       62.50            36        75.00
+                              Sports           5       10.42            41        85.42
+                              Truck            2        4.17            43        89.58
+                              Wagon            5       10.42            48       100.00
